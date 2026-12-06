@@ -1,0 +1,6 @@
+{
+  // للنشر عبر Cloudflare Workers (المسار الذي توصي به Cloudflare للمشاريع الجديدة)
+  "name": "wasel-projects",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
